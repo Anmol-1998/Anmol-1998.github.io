@@ -3,84 +3,244 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Anmol Dubey</title>
-<meta name="description" content="Backend engineer in Mumbai. PostgreSQL performance, data pipelines in Python and Spark, and billing that adds up.">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;600&family=Sofia+Sans+Condensed:wght@800&display=swap">
+<title>Anmol Dubey, backend engineer in Mumbai</title>
+<meta name="description" content="Backend engineer in Mumbai. PostgreSQL performance, data pipelines that are safe to run twice, and billing that adds up.">
+<link rel="canonical" href="https://anmol-1998.github.io/">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Anmol Dubey, backend engineer">
+<meta property="og:description" content="Slow databases made fast, pipelines safe to run twice, and billing that adds up.">
+<meta property="og:url" content="https://anmol-1998.github.io/">
+<meta property="og:image" content="https://anmol-1998.github.io/img/share.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#ffc91f">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23ffc91f'/%3E%3Cpath d='M5 9h22v6H5zM5 19h3v6H5z' fill='%231c1a10'/%3E%3C/svg%3E">
+<link rel="preload" href="img/anek.woff2" as="font" type="font/woff2" crossorigin>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Anmol Dubey","jobTitle":"Backend engineer","url":"https://anmol-1998.github.io/","address":{"@type":"PostalAddress","addressLocality":"Mumbai","addressCountry":"IN"},"sameAs":["https://github.com/Anmol-1998"]}</script>
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#fff,#120d0b);--ink:light-dark(#111,#f7efea);--soft:light-dark(#6a625e,#b7a9a1);--line:light-dark(#111,#5a4a42);--hot:#ff4a1c}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
-*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Instrument Sans",system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3,.n{font-family:"Sofia Sans Condensed","Arial Narrow",system-ui,sans-serif;font-weight:800;line-height:1.02;margin:0}
-h2{font-size:clamp(34px,5vw,48px)}h3{font-size:27px}p{margin:0;max-width:66ch}
-a{color:inherit;text-underline-offset:4px;text-decoration-thickness:2px}a:focus-visible{outline:3px solid var(--hot);outline-offset:4px}
-.band{padding:clamp(40px,6vw,80px) max(5vw,16px)}.in{max-width:1180px;margin:auto}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
-@media print{.band{padding:18px 0}nav{display:none}}
+@font-face{font-family:Anek;src:url(img/anek.woff2) format("woff2");font-weight:400 800;font-stretch:100% 125%;font-display:swap}
+:root{color-scheme:light dark;--cab:#ffc91f;--black:#1c1a10;--page:light-dark(#fff,#1c1a10);--ink:light-dark(#1c1a10,#f6f2e2);--soft:light-dark(#5f5a45,#bdb69c);--line:light-dark(#d9d5c5,#48432f);--wrong:light-dark(#b3261e,#ff9d92);--edge:max(5vw,18px)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--page);color:var(--ink);font:400 18px/1.55 Anek,system-ui,sans-serif}
+h1,h2,h3,p,ul,dl,dd,figure{margin:0}
+h1,h2,h3{font-weight:750;font-stretch:125%;line-height:1.08;letter-spacing:-.015em;text-wrap:balance}
+h2{font-size:clamp(30px,4.6vw,50px)}
+h3{font-size:clamp(22px,2.6vw,28px);line-height:1.18}
+p,dd,li{max-width:64ch}
+a{color:inherit;text-decoration-thickness:2px;text-underline-offset:.22em}
+a:hover{text-decoration-thickness:4px}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+img,video{display:block;max-width:100%;height:auto}
+.wrap{max-width:1160px;margin-inline:auto;padding-inline:var(--edge)}
+.skip{position:absolute;left:-999px}.skip:focus{left:var(--edge);top:8px;background:var(--black);color:#fff;padding:10px 16px;z-index:9}
+.soft{color:var(--soft)}
+section{padding-block:clamp(52px,8vw,104px)}
+section+section{border-top:1px solid var(--line)}
+.links{display:flex;flex-wrap:wrap;gap:0 26px}.links a{display:inline-flex;align-items:center;min-height:44px;font-weight:650}
+button,.btn{font:650 18px/1.2 Anek,system-ui,sans-serif;min-height:48px;padding:12px 20px;border:2px solid currentColor;border-radius:0;background:none;color:inherit;cursor:pointer;display:inline-flex;align-items:center;text-decoration:none}
+
+/* opening */
+.top{background:var(--cab);color:var(--black);--ink:var(--black)}
+.top nav{display:flex;flex-wrap:wrap;gap:0 24px;padding-block:10px}
+.top nav a{display:inline-flex;align-items:center;min-height:44px;font-weight:650;text-decoration:none}.top nav a:hover{text-decoration:underline;text-decoration-thickness:2px}
+.intro{display:grid;gap:18px;padding-block:clamp(26px,5vw,64px) clamp(28px,4vw,48px)}
+h1{font-size:clamp(46px,11.4vw,132px);font-weight:800;line-height:.94;letter-spacing:-.035em;margin-left:-.04em}
+.role{font-size:clamp(20px,2.4vw,28px);line-height:1.3;font-weight:650;max-width:none}
+.lead{font-size:clamp(19px,2vw,23px);line-height:1.42;max-width:46ch}
+.act{display:flex;flex-wrap:wrap;gap:12px;margin-top:6px}
+.btn.main,.race button{background:var(--black);color:var(--cab);border-color:var(--black)}
+.race{border-top:2px solid var(--black);padding-block:22px clamp(34px,5vw,56px);display:grid;gap:14px}
+.race figcaption{font-weight:650}
+.lane{display:grid;gap:4px}
+.lane b{font-size:clamp(26px,4vw,42px);line-height:1.1;font-stretch:125%;font-weight:750;font-variant-numeric:tabular-nums}
+.lane span{display:block;height:clamp(30px,5vw,52px);background:var(--black);transform-origin:left}
+.lane.fast span{width:.712%;min-width:3px}
+.race button{justify-self:start;margin-top:4px}
+
+/* work */
+.scale{margin-top:16px;font-size:clamp(18px,1.9vw,21px)}
+.results{margin-top:clamp(34px,5vw,60px);display:grid;gap:clamp(36px,5vw,60px)}
+.result{display:grid;gap:12px}
+.result .so{font-weight:650}
+.kinds{display:grid;grid-template-columns:repeat(19,1fr);gap:4px;max-width:520px;margin-top:8px}
+.kinds i{aspect-ratio:1;background:var(--line)}.kinds i.hot{background:var(--cab);box-shadow:inset 0 0 0 2px var(--ink)}
+.result figcaption{margin-top:10px;font-size:16px;color:var(--soft);max-width:52ch}
+
+/* projects */
+.case{display:grid;gap:26px;margin-top:clamp(40px,6vw,72px)}
+.case+.case{border-top:1px solid var(--line);padding-top:clamp(40px,6vw,72px)}
+.case header{display:grid;gap:10px}
+dl{display:grid;gap:20px}dt{font-weight:750}dd+dt{margin-top:0}
+.pic{width:min(100%,300px)}.pic video,.pic img{width:100%;background:#1c1a10}
+.pic figcaption{margin-top:8px;font-size:16px;color:var(--soft)}
+.rule{border:2px solid var(--ink);padding:clamp(16px,2.6vw,28px);display:grid;gap:16px}
+.pick{display:flex;flex-wrap:wrap;gap:10px}
+.pick button[aria-pressed=true]{background:var(--ink);color:var(--page);border-color:var(--ink)}
+table{border-collapse:collapse;width:100%;font-size:17px;line-height:1.35;table-layout:fixed}
+th,td{text-align:left;vertical-align:top;padding:11px 12px 11px 0;border-top:1px solid var(--line)}
+thead th{border-top:0;padding-top:0;font-weight:750}
+.end{font-weight:650;min-height:3.1em}.end.bad{color:var(--wrong)}
+.wait{color:var(--soft)}
+.hide{visibility:hidden}
+
+.skills{display:grid;gap:26px;margin-top:30px}
+.skills h3{margin-bottom:6px;font-size:22px}
+.last{background:var(--cab);color:var(--black);--ink:var(--black);border:0!important}
+.last .links{margin-top:16px;font-size:20px}
+
+@media(min-width:860px){
+ .result{grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:14px 56px}
+ .case.with{grid-template-columns:minmax(0,1fr) 300px;column-gap:72px;align-items:start}
+ .case.with header,.case.with .rule{grid-column:1}.case.with .body{grid-column:1}
+ .case.with .pic{grid-column:2;grid-row:1/span 4}
+ .skills{grid-template-columns:repeat(3,minmax(0,1fr));gap:40px}
+ .lane{grid-template-columns:190px 1fr;align-items:center}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media print{.top nav,.act,.race button,.pick,.pic,.skip{display:none}section,.case{padding-block:16px;margin-top:0;break-inside:avoid}body{font-size:12px}.top,.last{background:none}}
 </style>
 </head>
 <body>
-<style>
-header{padding:20px max(5vw,16px) 0}nav{display:flex;flex-wrap:wrap;gap:4px 26px}nav a{display:inline-flex;align-items:center;min-height:44px;font-weight:600;text-decoration:none}nav a:hover{text-decoration:underline}
-.top{display:grid;gap:22px;padding-block:clamp(24px,5vw,64px)}h1{font-size:clamp(56px,11vw,128px);line-height:.92}.lead{font-size:clamp(19px,2.2vw,23px);line-height:1.45;max-width:44ch}
-.fig{margin:0;color:#111;background:var(--hot);margin-right:calc(-1*max(5vw,16px));padding:clamp(20px,3vw,34px);display:grid;gap:14px}
-.fig p{font-weight:600}.bar{display:grid;gap:6px}.bar i{display:block;height:clamp(54px,9vw,104px);background:#111}.bar.after i{width:.712%;min-width:3px}.bar .n{font-size:clamp(34px,6vw,64px)}
-@media(min-width:900px){.top{grid-template-columns:minmax(0,5fr) minmax(0,7fr);align-items:end}}
-</style>
-<header><div class="in">
-<nav aria-label="Sections"><a href="#work">Work</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#contact">Contact</a></nav>
-<div class="top">
-<div style="display:grid;gap:20px"><h1>Anmol Dubey</h1><p class="lead">Backend engineer in Mumbai. I make slow databases fast, data pipelines safe to run twice, and billing numbers add up.</p></div>
-<figure class="fig" aria-label="One database query took 3.51 seconds before and 25 milliseconds after">
-<p>One query, the same rows returned</p>
-<div class="bar"><i></i><span class="n">3.51 s before</span></div>
-<div class="bar after"><i></i><span class="n">25 ms after</span></div>
+<a class="skip" href="#work">Skip to the work</a>
+<div class="top"><div class="wrap">
+<nav aria-label="Sections"><a href="#work">Work</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="https://github.com/Anmol-1998">GitHub</a></nav>
+<header class="intro">
+<h1>Anmol Dubey</h1>
+<p class="role">Backend engineer in Mumbai, five years on high-traffic systems</p>
+<p class="lead">I make slow databases fast, data pipelines safe to run twice, and billing numbers add up.</p>
+<div class="act"><a class="btn main" href="#work">See my work</a><a class="btn" href="#projects">See projects with code</a></div>
+</header>
+<figure class="race" id="race">
+<figcaption>One database query I rewrote, at its real speed. It returns the same rows.</figcaption>
+<div class="lane slow"><b>3.51 s</b><span></span></div>
+<div class="lane fast"><b>25 ms</b><span></span></div>
+<button type="button" hidden>Run both again</button>
 </figure>
-</div></div></header>
+</div></div>
 
-<style>
-#work{background:#111;color:#fff}#work .sub{color:#cfc7c2;margin-top:12px}
-.jobs{display:grid;gap:0;margin-top:34px}.jobs article{display:grid;gap:10px 40px;padding:26px 0;border-top:1px solid #56504c}.jobs .n{color:var(--hot);font-size:clamp(40px,6vw,60px)}.jobs .n small{display:block;font:600 16px/1.35 "Instrument Sans",system-ui,sans-serif;color:#fff;margin-top:6px}.jobs h3{margin-bottom:8px}
-@media(min-width:760px){.jobs article{grid-template-columns:minmax(0,4fr) minmax(0,8fr)}}
-</style>
-<section class="band" id="work"><div class="in">
-<h2>Five years on high-traffic systems</h2>
-<p class="sub">Rock Solid Solutions, Mumbai. Ad serving, a domain marketplace and real-time bidding: about 9,000 requests a second and 220 million log rows a day.</p>
-<div class="jobs">
-<article><div class="n">98.6%<small>of database time was in 8 of 114 kinds of query</small></div><div><h3>Finding the queries that matter</h3><p>I ranked every kind of query by the total time it took, not by how slow it looked, and rewrote from the top. Each rewrite was checked to return identical results. One report went from 17.5 seconds to 67 milliseconds.</p></div></article>
-<article><div class="n">1.7×<small>too high, at worst, after a second run</small></div><div><h3>A pipeline that is safe to run again</h3><p>An hourly job from Spark to PostgreSQL could inflate partners' totals when it ran twice. I made it safe to repeat and able to repair itself, and rebuilt the days that were wrong.</p></div></article>
-<article><div class="n">~12,000<small>domains remapped to the right owner</small></div><div><h3>Paying the right person</h3><p>Earnings now go to whoever owned the domain when the traffic was served. The change touched four services, so it went out in a fixed order, and each step had to pass before the next.</p></div></article>
-<article><div class="n">~6,000<small>requests a second on the traced entry points</small></div><div><h3>Seeing where time goes</h3><p>I added OpenTelemetry tracing, with sampling, to the busiest PHP entry points across three services.</p></div></article>
+<main>
+<section id="work"><div class="wrap">
+<h2>Rock Solid Solutions, Mumbai</h2>
+<p class="scale">Ad serving, a domain marketplace and real-time bidding. About 9,000 requests a second, and 220 million log rows a day.</p>
+<div class="results">
+<article class="result">
+<h3>One report went from 17.5 seconds to 67 milliseconds</h3>
+<div><p>I ranked every kind of query by the total time it took, not by how slow it looked, and rewrote from the top. Each rewrite was checked to return identical results.</p>
+<figure style="margin-top:18px"><div class="kinds" role="img" aria-label="114 squares, 8 of them marked"><i class="hot"></i><i class="hot"></i><i class="hot"></i><i class="hot"></i><i class="hot"></i><i class="hot"></i><i class="hot"></i><i class="hot"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><figcaption>Each square is one kind of query. The 8 marked ones took 98.6% of all database time.</figcaption></figure></div>
+</article>
+<article class="result">
+<h3>An hourly job that can run twice without harm</h3>
+<p>A Spark job feeding PostgreSQL could inflate partners’ totals when it ran again, at worst 1.7× too high. I made it safe to repeat and able to repair itself, then rebuilt the days that were wrong.</p>
+</article>
+<article class="result">
+<h3>About 12,000 domains now pay the right owner</h3>
+<p>Earnings go to whoever owned the domain when the traffic was served. The change touched four services, so it went out in a fixed order, and each step had to pass before the next.</p>
+</article>
+<article class="result">
+<h3>Tracing where about 6,000 requests a second come in</h3>
+<p>I added OpenTelemetry tracing, with sampling, to the busiest PHP entry points across three services.</p>
+</article>
 </div>
-<p style="margin-top:8px">I also review merge requests, and mentor junior engineers and interns.</p>
+<p style="margin-top:clamp(36px,5vw,60px)">I also review merge requests, and mentor junior engineers and interns.</p>
 </div></section>
 
-<style>
-.pro{display:grid;gap:34px;margin-top:34px}.pro article{border-top:6px solid var(--ink);padding-top:18px;display:grid;gap:12px;align-content:start}.pro ul{margin:0;padding-left:20px}.pro li{margin:4px 0}.pro .go{display:flex;flex-wrap:wrap;gap:2px 22px}.pro .go a{display:inline-flex;align-items:center;min-height:44px;font-weight:600}.pro .with{color:var(--soft)}
-@media(min-width:900px){.pro{grid-template-columns:repeat(3,minmax(0,1fr))}}
-</style>
-<section class="band" id="projects"><div class="in">
+<section id="projects"><div class="wrap">
 <h2>Projects you can open</h2>
-<p style="margin-top:12px">I build these with AI coding tools, and test every change. <a href="https://github.com/Anmol-1998/paperly/blob/paperless-shop/docs/ai-usage.md">How I use them</a>.</p>
-<div class="pro">
-<article><h3>Paperless, a stationery shop</h3><p class="with">Go, PostgreSQL, Docker</p><ul><li>Two buyers cannot both get the last item, and a double tap cannot order twice</li><li>Signed payment messages, refunds, GST invoices, coupons and business prices</li><li>Tested against a real database and in a real browser on every change</li></ul><div class="go"><a href="https://github.com/Anmol-1998/paperly/blob/paperless-shop/demo/README.md">Demo</a><a href="https://github.com/Anmol-1998/paperly/tree/paperless-shop">Code</a><a href="https://github.com/Anmol-1998/paperly/blob/paperless-shop/docs/FIND-YOUR-WAY.md">Code map</a></div></article>
-<article><h3>Job Intelligence</h3><p class="with">Python, FastAPI, SQLAlchemy, PostgreSQL</p><ul><li>Reads public job boards from six hiring systems and keeps the history of each job</li><li>Workers share one queue without doing the same work twice, and carry on after a crash</li><li>A board that fails to answer never closes a job by mistake</li></ul><div class="go"><a href="https://github.com/Anmol-1998/job-intelligence">Code</a><a href="https://github.com/Anmol-1998/job-intelligence/blob/master/docs/FIND-YOUR-WAY.md">Code map</a></div></article>
-<article><h3>Pit stop training</h3><p class="with">JavaScript, no framework, works offline</p><ul><li>Free training for backend, security, networking and system administration</li><li>31 narrated lectures, 60 practice tasks, and exercises that check themselves</li><li>No account, no tracking, and no AI needed</li></ul><div class="go"><a href="https://anmol-1998.github.io/pitstop-training/">Open it</a><a href="https://github.com/Anmol-1998/pitstop-training">Code</a></div></article>
-</div></div></section>
+<p class="scale">I build these with AI coding tools, and test every change. <a href="https://github.com/Anmol-1998/paperly/blob/paperless-shop/docs/ai-usage.md">How I use them</a></p>
 
-<style>
-#skills{background:var(--hot);color:#111}.sk{display:grid;gap:26px;margin-top:30px}.sk h3{margin-bottom:6px}@media(min-width:760px){.sk{grid-template-columns:repeat(3,minmax(0,1fr))}}
-#contact .big{white-space:nowrap;font:800 clamp(24px,5.4vw,56px)/1.1 "Sofia Sans Condensed","Arial Narrow",system-ui,sans-serif;overflow-wrap:anywhere;display:inline-block;margin-top:14px}
-</style>
-<section class="band" id="skills"><div class="in">
+<article class="case with">
+<header><h3>Paperless, a stationery shop</h3><p class="soft">Go, PostgreSQL, Docker. Orders, signed payment messages, refunds, GST invoices, coupons and business prices.</p></header>
+<figure class="pic"><video controls playsinline preload="none" width="720" height="1280" poster="img/paperless.webp" aria-label="Demo of the shop, with its steps written on screen"><source src="img/paperless-demo.mp4" type="video/mp4"></video><figcaption>One order from both sides, 2 min 10 s. The names and orders are made up.</figcaption></figure>
+<div class="body"><dl>
+<div><dt>The problem</dt><dd>Two people press Buy on the last diary in the same second. If both checkouts read “1 left”, the shop sells it twice.</dd></div>
+<div><dt>What the shop does</dt><dd>It locks the stock row as it reads it, so the second checkout waits and then sees the new number. A cart with several items locks them in a fixed order, so two carts can never block each other for good.</dd></div>
+</dl></div>
+<div class="rule" id="rule">
+<p><b>Two buyers, one diary, the same second</b></p>
+<div class="pick" hidden><button type="button" data-lock="1" aria-pressed="true">With the lock</button><button type="button" data-lock="0" aria-pressed="false">Without it</button></div>
+<table><thead><tr><th scope="col">First buyer</th><th scope="col">Second buyer</th></tr></thead><tbody>
+<tr><td>Locks the row, sees 1 left</td><td class="wait">Waits</td></tr>
+<tr><td>Order placed</td><td class="wait">Waits</td></tr>
+<tr><td></td><td>Sees 0 left, is told it has gone</td></tr>
+</tbody></table>
+<p class="end" aria-live="polite">One diary, one order.</p>
+</div>
+<div class="body"><dl>
+<div><dt>How it is checked</dt><dd>A test sends two checkouts at once for one item, against a real PostgreSQL database. Exactly one must succeed. It runs on every change.</dd></div>
+</dl>
+<div class="links" style="margin-top:10px"><a href="https://github.com/Anmol-1998/paperly/blob/71394b7a76a8865cfb9f224e6e536f9770c05501/internal/platform/httpserver/place_order.go#L39">The lock</a><a href="https://github.com/Anmol-1998/paperly/blob/71394b7a76a8865cfb9f224e6e536f9770c05501/internal/platform/httpserver/commerce_integration_test.go#L115">The test</a><a href="https://github.com/Anmol-1998/paperly/tree/paperless-shop">All the code</a><a href="https://github.com/Anmol-1998/paperly/blob/paperless-shop/docs/FIND-YOUR-WAY.md">Code map</a></div></div>
+</article>
+
+<article class="case">
+<header><h3>Job Intelligence</h3><p class="soft">Python, FastAPI, SQLAlchemy, PostgreSQL. Reads public job boards from six hiring systems and keeps the history of each job.</p></header>
+<dl>
+<div><dt>The problem</dt><dd>Job boards fail, or send half a list. If “not in the list” meant “closed”, one bad visit would wipe out good jobs.</dd></div>
+<div><dt>What it does</dt><dd>Only a complete visit counts as proof that a job is missing.</dd></div>
+</dl>
+<div class="rule"><table><thead><tr><th scope="col">What the visit found</th><th scope="col">What happens to the job</th></tr></thead><tbody>
+<tr><td>The visit failed or stopped halfway</td><td>Nothing changes</td></tr>
+<tr><td>Full list, and the job is missing</td><td>Marked as disappeared</td></tr>
+<tr><td>Missing from a second full list</td><td>Marked as closed</td></tr>
+</tbody></table></div>
+<p>Workers share one queue. Each takes the next board that no other worker holds, and a crashed worker’s board goes back in the queue when its time runs out.</p>
+<div class="links"><a href="https://github.com/Anmol-1998/job-intelligence/blob/d87f325a0acc845de3f830a1a325e70f99713173/tests/test_reconciliation.py#L14">The closing test</a><a href="https://github.com/Anmol-1998/job-intelligence/blob/d87f325a0acc845de3f830a1a325e70f99713173/job_intelligence/crawler/queue.py#L10">The queue</a><a href="https://github.com/Anmol-1998/job-intelligence">All the code</a><a href="https://github.com/Anmol-1998/job-intelligence/blob/master/docs/FIND-YOUR-WAY.md">Code map</a></div>
+</article>
+
+<article class="case with">
+<header><h3>Pit stop training</h3><p class="soft">Plain JavaScript, no framework. Free training for backend, security, networking and system administration.</p></header>
+<figure class="pic"><a href="https://anmol-1998.github.io/pitstop-training/"><img src="img/pitstop.webp" width="585" height="777" loading="lazy" alt="A Pit stop lecture called How Git really works, with a drawn diagram and play button"></a></figure>
+<div class="body"><dl>
+<div><dt>The problem</dt><dd>Learning should not need an account, a subscription or a steady connection.</dd></div>
+<div><dt>What it does</dt><dd>After the first visit it works offline. It has 31 narrated lectures, 60 practice tasks, and exercises that check themselves, with no account and no tracking.</dd></div>
+</dl>
+<div class="links" style="margin-top:10px"><a href="https://anmol-1998.github.io/pitstop-training/">Open the training</a><a href="https://github.com/Anmol-1998/pitstop-training">All the code</a></div></div>
+</article>
+</div></section>
+
+<section id="skills"><div class="wrap">
 <h2>What I work with</h2>
-<div class="sk">
+<div class="skills">
 <div><h3>At work</h3><p>Python, PHP, SQL, PostgreSQL, Spark</p></div>
 <div><h3>What I am good at</h3><p>Query performance, repeatable pipelines, money and billing logic, tracing, code review</p></div>
 <div><h3>Growing into</h3><p>Go, Java and Spring, applied AI with proper evaluation</p></div>
 </div>
-<p style="margin-top:30px"><b>Education:</b> Master of Computer Applications, TIMSCDR, Mumbai</p>
+<p style="margin-top:34px"><b>Education:</b> Master of Computer Applications, TIMSCDR, Mumbai</p>
 </div></section>
-<section class="band" id="contact"><div class="in"><h2>Talk to me</h2><a class="big" href="https://github.com/Anmol-1998">github.com/Anmol-1998</a></div></section>
+
+<section class="last" id="contact"><div class="wrap">
+<h2>Find me on GitHub</h2>
+<div class="links"><a href="https://github.com/Anmol-1998">github.com/Anmol-1998</a></div>
+</div></section>
+</main>
+<script>
+(function(){
+  var still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+  // The two bars take exactly as long as the two queries did.
+  var race=document.getElementById('race'),bs=race.querySelector('.slow span'),ts=race.querySelector('.slow b'),bf=race.querySelector('.fast span'),tf=race.querySelector('.fast b'),go=race.querySelector('button'),busy=0;
+  function run(){
+    if(busy)return;busy=1;var t0=performance.now();
+    (function f(){var t=performance.now()-t0,s=Math.min(t/3510,1);
+      bs.style.transform='scaleX('+s+')';ts.textContent=(s*3.51).toFixed(2)+' s';
+      bf.style.transform='scaleX('+Math.min(t/25,1)+')';tf.textContent=Math.min(Math.round(t),25)+' ms';
+      if(s<1)requestAnimationFrame(f);else busy=0})();
+  }
+  go.hidden=false;go.onclick=run;if(!still)setTimeout(run,500);
+
+  var plays={1:{rows:[['Locks the row, sees 1 left','Waits'],['Order placed','Waits'],['','Sees 0 left, is told it has gone']],end:'One diary, one order.'},
+             0:{rows:[['Sees 1 left','Sees 1 left'],['Order placed','Order placed'],['','']],end:'One diary, two orders. Somebody has to be told sorry.'}};
+  var box=document.getElementById('rule'),trs=box.querySelectorAll('tbody tr'),end=box.querySelector('.end'),btns=box.querySelectorAll('button'),timers=[];
+  box.querySelector('.pick').hidden=false;
+  btns.forEach(function(b){b.onclick=function(){
+    var k=+b.dataset.lock,p=plays[k];timers.forEach(clearTimeout);timers=[];
+    btns.forEach(function(x){x.setAttribute('aria-pressed',x===b)});
+    end.textContent='';end.className='end'+(k?'':' bad');
+    trs.forEach(function(tr,i){
+      [0,1].forEach(function(c){tr.children[c].textContent=p.rows[i][c]||'\u00a0';tr.children[c].className=p.rows[i][c]==='Waits'?'wait':''});
+      tr.className=still?'':'hide';if(!still)timers.push(setTimeout(function(){tr.className=''},250+i*600))});
+    timers.push(setTimeout(function(){end.textContent=p.end},still?0:250+(k?3:2)*600));
+  }});
+})();
+</script>
 </body>
 </html>
