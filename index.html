@@ -176,10 +176,10 @@ thead th{border-top:0;padding-top:0;font-weight:750}
 <header><h3>Job Intelligence</h3><p class="soft">Python, FastAPI, SQLAlchemy, PostgreSQL. Reads public job boards from six hiring systems and keeps the history of each job.</p></header>
 <dl>
 <div><dt>The problem</dt><dd>Job boards fail, or send half a list. If “not in the list” meant “closed”, one bad visit would wipe out good jobs.</dd></div>
-<div><dt>What it does</dt><dd>Only a complete visit counts as proof that a job is missing.</dd></div>
+<div><dt>What it does</dt><dd>Only a complete list counts as proof that a job has left the board.</dd></div>
 </dl>
 <div class="rule"><table><thead><tr><th scope="col">What the visit found</th><th scope="col">What happens to the job</th></tr></thead><tbody>
-<tr><td>The visit failed or stopped halfway</td><td>Nothing changes</td></tr>
+<tr><td>The visit failed or stopped halfway</td><td>Stays as it was</td></tr>
 <tr><td>Full list, and the job is missing</td><td>Marked as disappeared</td></tr>
 <tr><td>Missing from a second full list</td><td>Marked as closed</td></tr>
 </tbody></table></div>
